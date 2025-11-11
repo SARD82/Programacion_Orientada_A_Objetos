@@ -1,0 +1,3 @@
+Aqui hay data XdNueva línea agregada al archivo.
+Esto es un ejemplo de escritura en Java.
+Fin del texto.
