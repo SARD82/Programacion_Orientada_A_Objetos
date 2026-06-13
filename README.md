@@ -1,6 +1,8 @@
-[![DOI](https://zenodo.org/badge/46740228.svg)](http://lcp02.fi-b.unam.mx/#)[![DOI](https://zenodo.org/badge/46740228.svg)](http://lcp02.fi-b.unam.mx/#)
+[![Temario](https://zenodo.org/badge/46740228.svg)](http://lcp02.fi-b.unam.mx/static/docs/TemarioPOO.pdf)[![Manual de laboratorio](https://zenodo.org/badge/46740228.svg)](http://lcp02.fi-b.unam.mx/static/docs/MADO-22_POO.pdf)
 
-# Programacion Orientada A Objetos
+# Programación Orientada A Objetos
+
+[English version](./README.en.md) | **Español**
 
 <table>
   <tr>
@@ -16,12 +18,47 @@
   </tr>
 </table>
 
-Actividades de la materia POO de la FI
+Actividades de la materia **Programación Orientada a Objetos (POO)** de la Facultad de Ingeniería, UNAM.
 
-## Aquí Podras Encontrar:
+## 📘 Aquí Podrás Encontrar:
 
-- Actividades en clase.
-- Reportes de práctica de laboratorio.
-- Series.
-- Proyectos.
-- Exámenes.
+- 💻 **Actividades en clase** y ejercicios en Java.
+- 🧪 **Reportes de práctica de laboratorio** (P1 – P12).
+- 📁 **Proyectos:** sistema de registro de estudiantes y patrones de diseño.
+- 📚 **Tareas** e investigaciones.
+
+## 🛠️ Tecnologías y conceptos aplicados
+
+- **Java** — Lenguaje principal de la materia.
+- **Paradigma POO:** Clases, objetos, herencia, polimorfismo, encapsulamiento.
+- **Interfaces y clases abstractas.**
+- **Manejo de excepciones.**
+- **Arreglos y colecciones.**
+- **Patrones de diseño:** Creacionales, estructurales y de comportamiento.
+
+## 📂 Estructura del Repositorio
+
+```
+├── Practicas/                      # Prácticas organizadas.
+│   ├── P1/ ... P12/                # Reportes de práctica de laboratorio.
+├── Proyectos/                      # Proyectos del curso.
+│   ├── patronesDiseño/             # Implementación de patrones de diseño.
+│   └── sistemaRegistroEstudiantes/ # Sistema CRUD de registro de estudiantes.
+├── Tareas/                         # Tareas del semestre.
+│   ├── Arreglos/                   # Ejercicios con arreglos en Java.
+│   └── Investigacion/              # Reportes de investigación.
+├── README.md                       # Documentación en español (este archivo).
+└── README.en.md                    # Documentación en inglés.
+```
+
+## 👥 Créditos
+
+Desarrollado por **Santiago Durán Rendón**.
+
+**Facultad de Ingeniería, UNAM** – Ingeniería en Computación.
+
+## 📄 Licencia
+
+Este repositorio fue realizado con fines educativos. Puedes reutilizar el código siempre y cuando cites la fuente y no lo uses con fines comerciales sin permiso.
+
+---
