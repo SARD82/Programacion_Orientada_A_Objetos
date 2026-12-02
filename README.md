@@ -1,5 +1,3 @@
-[![Temario](https://zenodo.org/badge/46740228.svg)](http://lcp02.fi-b.unam.mx/static/docs/TemarioPOO.pdf)[![Manual de laboratorio](https://zenodo.org/badge/46740228.svg)](http://lcp02.fi-b.unam.mx/static/docs/MADO-22_POO.pdf)
-
 # Programación Orientada A Objetos
 
 [English version](./README.en.md) | **Español**

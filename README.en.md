@@ -1,5 +1,3 @@
-[![Syllabus](https://zenodo.org/badge/46740228.svg)](http://lcp02.fi-b.unam.mx/static/docs/TemarioPOO.pdf)[![Lab manual](https://zenodo.org/badge/46740228.svg)](http://lcp02.fi-b.unam.mx/static/docs/MADO-22_POO.pdf)
-
 # Object-Oriented Programming
 
 **English** | [Versión en español](./README.md)
